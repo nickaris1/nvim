@@ -37,6 +37,9 @@ return {
 			classFunctions = { "cva", "tw\\.[a-z-]+" },
 			experimental = config_file and {
 				configFile = config_file,
+        cssConfigPath =  config_file,
+
+
 				classRegex = {
 					[=[=\s*["'`]([^"'`]*)["'`]]=],
 					[=[:\s*["'`]([^"'`]*)["'`]]=],

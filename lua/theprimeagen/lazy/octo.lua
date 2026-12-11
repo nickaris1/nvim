@@ -24,7 +24,7 @@ return {
     {
       "<leader>Op",
       "<CMD>Octo pr list<CR>",
-      desc = "List GitHub PullRequests",
+      desc = "List GitHub Pull Requests",
     },
     {
       "<leader>Od",
