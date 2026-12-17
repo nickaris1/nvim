@@ -1,9 +1,13 @@
 return {
-  "monkoose/neocodeium",
-  event = "VeryLazy",
+  "github/copilot.vim",
+  cmd = "Copilot",
+  lazy = false,
   config = function()
-    local neocodeium = require("neocodeium")
-    neocodeium.setup()
-    vim.keymap.set("i", "<A-f>", neocodeium.accept)
+    vim.g.copilot_enabled = 0
+
+    vim.keymap.set("i", "<M-g>", "<Plug>(copilot-suggest)", {
+      silent = true,
+      remap = true,
+    })
   end,
 }
